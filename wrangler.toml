@@ -1,0 +1,21 @@
+# AUREVIA / ASA — Wrangler configuration
+# Reconstructed from the live Worker `asa` settings:
+#   bindings: ASSETS (assets), DB (d1)
+#   compatibility_date: 2026-11-01
+#   usage_model: standard
+#
+# The original Worker was deployed with `has_assets: true` and `has_modules: true`,
+# i.e. an ES-module Worker with a static-assets binding.
+
+name = "asa"
+main = "original-worker/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "original-assets"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "asa-db"
+database_id = "332d0325-cab9-4b0a-ad90-65da9bf9acbe"
